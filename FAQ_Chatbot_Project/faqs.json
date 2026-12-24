@@ -1,0 +1,42 @@
+[
+    {
+        "question": "How can I apply for admission?",
+        "answer": "You can apply for admission by filling out the application form on the college website."
+    },
+    {
+        "question": "What documents are required for admission?",
+        "answer": "You need academic certificates, identity proof, photographs and other required documents."
+    },
+    {
+        "question": "How do I pay my college fees?",
+        "answer": "You can pay your college fees through the student portal using online payment methods."
+    },
+    {
+        "question": "Where can I get my fee receipt?",
+        "answer": "You can download your fee receipt from the student portal."
+    },
+    {
+        "question": "When will semester examinations start?",
+        "answer": "Check the college examination timetable for semester examination dates."
+    },
+    {
+        "question": "How can I download my hall ticket?",
+        "answer": "Log in to the student portal and download your hall ticket from the examination section."
+    },
+    {
+        "question": "How can I check my exam results?",
+        "answer": "You can check your examination results on the university results website."
+    },
+    {
+        "question": "What are the library timings?",
+        "answer": "The library is generally open during college working hours."
+    },
+    {
+        "question": "How can I borrow a library book?",
+        "answer": "Visit the library with your college identity card and ask the librarian to issue a book."
+    },
+    {
+        "question": "How can I contact the college office?",
+        "answer": "You can visit the college administration office during working hours."
+    }
+]
